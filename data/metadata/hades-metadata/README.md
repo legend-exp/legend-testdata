@@ -12,8 +12,8 @@ The germanium record of `V99001A` is in the mock _legend-metadata_
 (`../legend-metadata/hardware/detectors/germanium/diodes`), where
 _legend-pygeom-hades_ reads it.
 
-All files come from the public dummy geometry of _legend-pygeom-hades_ (commit
-`e444996`):
+All files come from the public dummy geometry of _legend-pygeom-hades_
+(v1.0.0):
 
 - `hardware/cryostat/V99001A`: dimensions of the cryostat, the detector holder
   and the wrap, and the positions of holder, wrap and detector in the cryostat.
